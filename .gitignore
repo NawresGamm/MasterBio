@@ -1,0 +1,39 @@
+# Environnements Python (gardés hors repo)
+venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# Modèles lourds locaux
+*.bin
+*.pt
+*.pth
+
+# Index vectoriel local (regénérable)
+Biopackaging_table_extractor-main/chroma_db/
+
+# Outils locaux
+.superpowers/
+.cursor/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+*.swp
+
+# NOTE: .env et pdfs/ SONT versionnés volontairement (repo privé recommandé)
+.env
+Biopackaging_table_extractor-main/pdfs/
+Biopackaging_table_extractor-main/output/
+Biopackaging_table_extractor-main/output/
+Biopackaging_table_extractor-main/pdfs/
+Biopackaging_table_extractor-main/output/
+Biopackaging_table_extractor-main/catboost_info/
+venv/
+Biopackaging_table_extractor-main/output/
+Biopackaging_table_extractor-main/catboost_info/
+venv/

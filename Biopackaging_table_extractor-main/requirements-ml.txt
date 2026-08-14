@@ -1,0 +1,13 @@
+# Optional ML stack for prediction/run_ml_pipeline.py
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+joblib>=1.3
+python-dotenv>=1.0
+langchain-core>=0.2
+
+# Recommended for benchmark (install what you need)
+catboost>=1.2
+xgboost>=2.0
+lightgbm>=4.0
+shap>=0.44

@@ -1,0 +1,108 @@
+# =============================================================================
+# Biopackaging table extractor — install pour exécuter le projet
+# =============================================================================
+# Depuis ce dossier :
+#   python -m venv venv
+#   # Windows:  .\venv\Scripts\Activate.ps1
+#   # Linux/Mac: source venv/bin/activate
+#   pip install --upgrade pip
+#   pip install -r requirements.txt
+#   playwright install chromium
+#
+# Puis créer un fichier .env (voir les clés dans le README / collaborateur)
+# et lancer :
+#   python langchain_agentic_pipeline.py --model deepseek --skip-literature
+#
+# Versions épinglées depuis l'environnement de développement (2026-08).
+# Pour un pin exact de TOUTES les dépendances transitives :
+#   pip install -r requirements-lock.txt
+# =============================================================================
+
+# Env / HTTP
+python-dotenv==1.2.2
+requests==2.34.2
+httpx==0.28.1
+PyYAML==6.0.2
+beautifulsoup4==4.15.0
+aiohttp==3.14.1
+tenacity==9.1.4
+
+# LLM / agents / tracing
+openai==2.44.0
+groq==0.37.1
+langchain==1.3.11
+langchain-core==1.4.8
+langchain-community==0.4.2
+langchain-groq==1.1.3
+langchain-text-splitters==1.1.2
+langgraph==1.2.7
+langsmith==0.9.4
+pydantic==2.13.4
+pydantic-settings==2.14.2
+
+# PDF / tables / OCR (Docling + RapidOCR)
+PyMuPDF==1.24.14
+pypdf==6.14.2
+pypdfium2==5.11.0
+docling==2.108.0
+docling-core==2.85.0
+docling-ibm-models==3.13.3
+docling-parse==7.4.0
+rapidocr==3.9.0
+onnxruntime==1.27.0
+opencv-python==4.13.0.92
+pillow==12.2.0
+pandas==3.0.3
+numpy==2.3.5
+openpyxl==3.1.5
+python-docx==1.2.0
+tabulate==0.10.0
+lxml==6.1.1
+
+# RAG / embeddings
+chromadb==1.5.9
+sentence-transformers==5.6.0
+torch==2.12.1
+torchvision==0.27.1
+transformers==5.12.1
+huggingface_hub==1.21.0
+safetensors==0.8.0
+tokenizers==0.22.2
+accelerate==1.14.0
+
+# ML / XAI
+scikit-learn==1.9.0
+scipy==1.17.1
+joblib==1.5.3
+shap==0.51.0
+cloudpickle==3.1.2
+numba==0.65.1
+llvmlite==0.47.0
+
+# Literature search
+google-search-results==2.4.2
+playwright==1.61.0
+pdf2image==1.17.0
+
+# Utils
+tqdm==4.68.3
+rich==15.0.0
+click==8.4.2
+regex==2026.6.28
+filetype==1.2.0
+Faker==40.27.0
+pytest==9.1.1
+SQLAlchemy==2.0.51
+orjson==3.11.9
+ujson==5.13.0
+xxhash==3.8.0
+psutil==7.2.2
+mpire==2.10.2
+semchunk==3.2.5
+marko==2.2.3
+rtree==1.4.1
+shapely==2.1.2
+jsonschema==4.26.0
+protobuf==7.35.1
+grpcio==1.81.1
+uvicorn==0.49.0

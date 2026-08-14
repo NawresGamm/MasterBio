@@ -1,0 +1,30 @@
+- id: default
+  query: "edible film biopolymer starch chitosan mechanical properties packaging"
+  scholar_query: "biopackaging AND Formulations"
+  year_from: 2021
+  year_to: 2026
+  max_results: 100
+- id: edible_starch_mechanical
+  query: "edible film starch chitosan mechanical properties"
+  scholar_query: "edible film starch chitosan mechanical properties"
+  year_from: 2021
+  year_to: 2026
+  max_results: 100
+- id: barrier_wvp
+  query: "edible film water vapor permeability WVTR bioplastic packaging"
+  scholar_query: "edible film water vapor permeability WVTR"
+  year_from: 2021
+  year_to: 2026
+  max_results: 100
+- id: plasticizer_effects
+  query: "edible film plasticizer glycerol mechanical barrier properties"
+  scholar_query: "edible film plasticizer glycerol mechanical"
+  year_from: 2021
+  year_to: 2026
+  max_results: 100
+- id: biopackaging_formulations
+  query: "biopackaging formulations edible film mechanical properties"
+  scholar_query: "biopackaging AND Formulations"
+  year_from: 2021
+  year_to: 2026
+  max_results: 100

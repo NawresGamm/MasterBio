@@ -1,0 +1,5 @@
+# Optional OCR extras (Docling default uses RapidOCR + onnxruntime — already via docling/rapidocr)
+# PaddleOCR is no longer required. Keep this file only if you re-enable paddle later.
+#
+# Default stack (already installed with the project):
+#   rapidocr + onnxruntime
